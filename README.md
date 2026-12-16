@@ -106,7 +106,7 @@ Para llevar el pipeline a un flujo automatizado tipo producción, se configuró 
 * **Tarea 2 (`Notebooks-04`):** Dependiente de la Tarea 1; generación de consultas SQL y visualizaciones BI (`Succeeded` — **17s**).
 * **Duración total del pipeline End-to-End:** **58 segundos** (`Succeeded`).
 
-![Orquestación Databricks Workflows](JOBPY.png)
+![Orquestación Databricks Workflows](Evidenciasjobs/JOBPY.png)
 
 ---
 
