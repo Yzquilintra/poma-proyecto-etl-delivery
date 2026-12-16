@@ -3,7 +3,7 @@
 **Trabajo Práctico Integrador (TPI)** — *Python para Análisis de Datos (ETL en Databricks)*  
 **Programa:** Data Academy Latam (Edición 5)  
 **Docente:** Ing. Christian Condori  
-**Autor:** Alexi Poma  
+**Autor:** Poma  
 
 ---
 
